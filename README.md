@@ -1,3 +1,5 @@
+> **This is a copy of [semver-check](https://github.com/jagodevreede/semver-check) by Jago de Vreede.** Go there for updates, questions and issues.
+
 # SemVer check
 
 ![GitHub](https://img.shields.io/github/license/jagodevreede/semver-check)
